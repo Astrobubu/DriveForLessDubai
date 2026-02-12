@@ -40,7 +40,7 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: [0.25, 0.4, 0.25, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? 'bg-background/70 backdrop-blur-2xl border-b border-white/[0.04] shadow-[0_1px_30px_rgba(0,0,0,0.4)]'
+          ? 'bg-background/70 backdrop-blur-2xl shadow-[0_1px_30px_rgba(0,0,0,0.4)]'
           : 'bg-transparent'
       }`}
     >
