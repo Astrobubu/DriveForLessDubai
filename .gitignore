@@ -44,3 +44,5 @@ mcp.json
 next-env.d.ts
 pcis/
 copy-images.ps1
+
+.vercel

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans, Space_Mono } from "next/font/google";
 import "./globals.css";
 import JsonLd from "@/components/seo/JsonLd";
-import MobileWhatsAppBar from "@/components/persistent/MobileWhatsAppBar";
+
 import ExitIntentPopup from "@/components/persistent/ExitIntentPopup";
 import ScrollToast from "@/components/persistent/ScrollToast";
 
@@ -69,7 +69,6 @@ export default function RootLayout({
       </head>
       <body className="antialiased bg-background text-text-primary font-body">
         {children}
-        <MobileWhatsAppBar />
         <ExitIntentPopup />
         <ScrollToast />
       </body>

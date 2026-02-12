@@ -30,7 +30,7 @@ export default function ScrollToast() {
           animate={{ opacity: 1, y: 0, x: 0 }}
           exit={{ opacity: 0, y: 40 }}
           transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-          className="fixed z-[55] bottom-20 right-4 md:bottom-6 md:right-6 max-w-sm"
+          className="fixed z-[55] bottom-4 right-4 md:bottom-6 md:right-6 max-w-sm"
         >
           <div className="bg-surface border border-white/10 rounded-xl p-4 shadow-2xl flex items-start gap-3">
             <div className="flex-shrink-0 w-10 h-10 bg-whatsapp/10 rounded-full flex items-center justify-center">

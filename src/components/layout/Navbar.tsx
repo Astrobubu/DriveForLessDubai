@@ -38,14 +38,14 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex items-center justify-between h-[72px]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-8">
+        <div className="flex items-center justify-between h-[64px] sm:h-[72px]">
           {/* Logo */}
           <a href="#" className="flex items-baseline gap-px group relative">
-            <span className="font-heading text-lg font-bold text-text-primary tracking-[0.04em] group-hover:text-gold transition-colors duration-300">
+            <span className="font-heading text-[15px] sm:text-lg font-bold text-text-primary tracking-[0.04em] group-hover:text-gold transition-colors duration-300">
               DRIVEFORLESS
             </span>
-            <span className="font-heading text-lg font-light text-gold tracking-[0.04em]">
+            <span className="font-heading text-[15px] sm:text-lg font-light text-gold tracking-[0.04em]">
               DUBAI
             </span>
             <span className="absolute -bottom-1 left-0 w-0 h-px bg-gold group-hover:w-full transition-all duration-500" />

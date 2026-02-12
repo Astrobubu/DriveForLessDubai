@@ -29,20 +29,20 @@ export default function CarCard({ car }: Props) {
         <div className="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60" />
 
         {/* Car name overlay on image */}
-        <div className="absolute bottom-3 left-5 z-[2]">
-          <h3 className="font-heading text-[22px] font-bold text-text-primary leading-tight">
+        <div className="absolute bottom-3 left-4 sm:left-5 z-[2]">
+          <h3 className="font-heading text-[18px] sm:text-[22px] font-bold text-text-primary leading-tight">
             {car.name}
           </h3>
           <div className="flex items-center gap-2 mt-0.5">
-            <span className="text-text-secondary text-[13px]">{car.year}</span>
+            <span className="text-text-secondary text-[12px] sm:text-[13px]">{car.year}</span>
             <span className="w-1 h-1 rounded-full bg-gold/40" />
-            <span className="text-gold/70 text-[13px]">{car.description}</span>
+            <span className="text-gold/70 text-[12px] sm:text-[13px]">{car.description}</span>
           </div>
         </div>
       </div>
 
       {/* Content area */}
-      <div className="p-5 pt-4 flex flex-col flex-1">
+      <div className="p-4 sm:p-5 pt-3 sm:pt-4 flex flex-col flex-1">
         {/* Pricing */}
         <div className="mb-4 mt-auto">
           <PricingBlock

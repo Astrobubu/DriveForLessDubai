@@ -38,17 +38,17 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section className="py-24 md:py-32 relative">
+    <section className="py-16 sm:py-24 md:py-32 relative">
       <div className="absolute top-0 inset-x-0 h-px section-divider" />
 
-      <div className="max-w-5xl mx-auto px-5 sm:px-8">
+      <div className="max-w-5xl mx-auto px-4 sm:px-5 md:px-8">
         <SectionHeader
           tag="HOW IT WORKS"
           title="Three Simple Steps"
           subtitle="No complicated forms. No waiting. Just pick, message, and drive."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+        <div className="grid grid-cols-3 gap-3 sm:gap-6 relative">
           {/* Connecting line (desktop only) */}
           <div className="hidden md:block absolute top-12 left-[20%] right-[20%] h-px bg-gradient-to-r from-gold/0 via-gold/20 to-gold/0" />
 
@@ -56,17 +56,17 @@ export default function HowItWorks() {
             <AnimatedSection key={step.number} delay={i * 0.12}>
               <div className="text-center relative">
                 {/* Step circle */}
-                <div className="relative inline-flex items-center justify-center w-[72px] h-[72px] rounded-2xl bg-surface border border-border mb-7 text-gold">
+                <div className="relative inline-flex items-center justify-center w-14 h-14 sm:w-[72px] sm:h-[72px] rounded-xl sm:rounded-2xl bg-surface border border-border mb-4 sm:mb-7 text-gold [&_svg]:w-5 [&_svg]:h-5 sm:[&_svg]:w-7 sm:[&_svg]:h-7">
                   {step.icon}
-                  <span className="absolute -top-2 -right-2 w-6 h-6 bg-gold text-background rounded-md text-[10px] font-bold flex items-center justify-center font-mono">
+                  <span className="absolute -top-1.5 -right-1.5 sm:-top-2 sm:-right-2 w-5 h-5 sm:w-6 sm:h-6 bg-gold text-background rounded-md text-[9px] sm:text-[10px] font-bold flex items-center justify-center font-mono">
                     {step.number}
                   </span>
                 </div>
 
-                <h3 className="font-heading text-lg font-bold text-text-primary mb-2.5">
+                <h3 className="font-heading text-[13px] sm:text-lg font-bold text-text-primary mb-1.5 sm:mb-2.5">
                   {step.title}
                 </h3>
-                <p className="text-text-secondary text-[13px] leading-relaxed max-w-[240px] mx-auto">
+                <p className="text-text-secondary text-[11px] sm:text-[13px] leading-relaxed max-w-[240px] mx-auto">
                   {step.description}
                 </p>
               </div>

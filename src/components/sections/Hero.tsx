@@ -82,11 +82,11 @@ export default function Hero() {
         variants={container}
         initial="hidden"
         animate="visible"
-        className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center pt-24 pb-20"
+        className="relative z-10 max-w-4xl mx-auto px-4 sm:px-8 text-center pt-24 pb-16 sm:pb-20"
       >
         {/* Tagline */}
-        <motion.div variants={fadeUp} className="mb-8">
-          <span className="inline-flex items-center gap-2 text-gold/70 text-[11px] font-mono tracking-[0.3em] uppercase border border-gold/15 px-5 py-2 rounded-full backdrop-blur-sm">
+        <motion.div variants={fadeUp} className="mb-6 sm:mb-8">
+          <span className="inline-flex items-center gap-2 text-gold/70 text-[10px] sm:text-[11px] font-mono tracking-[0.2em] sm:tracking-[0.3em] uppercase border border-gold/15 px-4 sm:px-5 py-2 rounded-full backdrop-blur-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-gold/60" />
             Luxury You Can Afford
           </span>
@@ -95,8 +95,8 @@ export default function Hero() {
         {/* Main headline */}
         <motion.h1
           variants={fadeUp}
-          className="font-heading font-bold text-text-primary leading-[1.05] mb-7"
-          style={{ fontSize: 'clamp(2.75rem, 8vw, 6rem)' }}
+          className="font-heading font-bold text-text-primary leading-[1.05] mb-5 sm:mb-7"
+          style={{ fontSize: 'clamp(2.25rem, 7vw, 6rem)' }}
         >
           Drive Dubai.
           <br className="sm:hidden" />{' '}
@@ -106,7 +106,7 @@ export default function Hero() {
         {/* Subtitle */}
         <motion.p
           variants={fadeUp}
-          className="text-text-secondary text-base md:text-lg max-w-lg mx-auto mb-12 leading-relaxed font-light"
+          className="text-text-secondary text-[15px] sm:text-base md:text-lg max-w-lg mx-auto mb-8 sm:mb-12 leading-relaxed font-light"
         >
           Premium car rentals at genuinely below-market rates.
           <br className="hidden sm:block" />
@@ -116,7 +116,7 @@ export default function Hero() {
         {/* CTA Buttons */}
         <motion.div
           variants={fadeUp}
-          className="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-20"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-3.5 mb-12 sm:mb-20 px-2 sm:px-0"
         >
           <a
             href="#fleet"
@@ -135,15 +135,15 @@ export default function Hero() {
         {/* Trust Stats — refined horizontal strip */}
         <motion.div
           variants={fadeUp}
-          className="flex flex-wrap justify-center gap-x-1 gap-y-2"
+          className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-x-1 gap-y-1 sm:gap-y-2"
         >
           {stats.map((stat, i) => (
             <div
               key={stat.text}
-              className="flex items-center gap-2 px-4 py-2.5"
+              className="flex items-center gap-1.5 sm:gap-2 px-2 sm:px-4 py-2 sm:py-2.5 justify-center sm:justify-start"
             >
-              <span className="text-gold/60">{stat.icon}</span>
-              <span className="text-text-secondary/70 text-[13px] whitespace-nowrap">
+              <span className="text-gold/60 flex-shrink-0">{stat.icon}</span>
+              <span className="text-text-secondary/70 text-[11px] sm:text-[13px] whitespace-nowrap">
                 {stat.text}
               </span>
               {i < stats.length - 1 && (

@@ -63,25 +63,25 @@ const features = [
 
 export default function WhyUs() {
   return (
-    <section id="why-us" className="py-24 md:py-32 relative">
+    <section id="why-us" className="py-16 sm:py-24 md:py-32 relative">
       {/* Background subtle shift */}
       <div className="absolute inset-0 bg-gradient-to-b from-surface/60 via-surface/30 to-transparent" />
       <div className="absolute top-0 inset-x-0 h-px section-divider" />
 
-      <div className="relative max-w-7xl mx-auto px-5 sm:px-8">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-5 md:px-8">
         <SectionHeader tag="WHY US" title="Why Drive With Us" />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 md:gap-5">
           {features.map((feature, i) => (
             <AnimatedSection key={feature.title} delay={i * 0.06}>
-              <div className="group p-6 rounded-xl bg-surface/80 border border-border hover:border-gold/15 transition-all duration-500 h-full hover:bg-surface-elevated">
-                <div className="w-10 h-10 rounded-lg bg-gold-muted flex items-center justify-center text-gold mb-5 group-hover:bg-gold/15 transition-colors duration-500">
+              <div className="group p-4 sm:p-6 rounded-xl bg-surface/80 border border-border hover:border-gold/15 transition-all duration-500 h-full hover:bg-surface-elevated">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-gold-muted flex items-center justify-center text-gold mb-3 sm:mb-5 group-hover:bg-gold/15 transition-colors duration-500 [&_svg]:w-4 [&_svg]:h-4 sm:[&_svg]:w-6 sm:[&_svg]:h-6">
                   {feature.icon}
                 </div>
-                <h3 className="font-heading text-[17px] font-bold text-text-primary mb-2">
+                <h3 className="font-heading text-[14px] sm:text-[17px] font-bold text-text-primary mb-1.5 sm:mb-2">
                   {feature.title}
                 </h3>
-                <p className="text-text-secondary text-[13px] leading-relaxed">
+                <p className="text-text-secondary text-[11px] sm:text-[13px] leading-relaxed">
                   {feature.description}
                 </p>
               </div>

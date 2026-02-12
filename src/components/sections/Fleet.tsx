@@ -17,11 +17,11 @@ export default function Fleet() {
       : fleet.filter((car) => car.category === categoryFilterMap[activeFilter]);
 
   return (
-    <section id="fleet" className="py-24 md:py-32 relative">
+    <section id="fleet" className="py-16 sm:py-24 md:py-32 relative">
       {/* Subtle background accent */}
       <div className="absolute top-0 inset-x-0 h-px section-divider" />
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-8">
         <SectionHeader
           tag="OUR FLEET"
           title="Choose Your Ride"
@@ -34,7 +34,7 @@ export default function Fleet() {
           onFilterChange={setActiveFilter}
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 md:gap-6">
           <AnimatePresence mode="popLayout">
             {filteredCars.map((car, i) => (
               <motion.div

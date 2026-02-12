@@ -48,24 +48,24 @@ function Stars({ count }: { count: number }) {
 
 export default function Testimonials() {
   return (
-    <section id="reviews" className="py-24 md:py-32 relative">
+    <section id="reviews" className="py-16 sm:py-24 md:py-32 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-surface/50 via-surface/20 to-transparent" />
       <div className="absolute top-0 inset-x-0 h-px section-divider" />
 
-      <div className="relative max-w-7xl mx-auto px-5 sm:px-8">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-5 md:px-8">
         <SectionHeader tag="TESTIMONIALS" title="What Our Clients Say" />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 md:gap-5">
           {testimonials.map((t, i) => (
             <AnimatedSection key={t.name} delay={i * 0.08} direction={i % 2 === 0 ? 'left' : 'right'}>
-              <article className="p-6 md:p-7 rounded-xl bg-surface/80 border border-border h-full flex flex-col relative overflow-hidden">
+              <article className="p-5 sm:p-6 md:p-7 rounded-xl bg-surface/80 border border-border h-full flex flex-col relative overflow-hidden">
                 {/* Subtle gold accent */}
                 <div className="absolute top-0 left-0 w-16 h-px bg-gradient-to-r from-gold/30 to-transparent" />
 
                 {/* Stars at top */}
                 <Stars count={t.stars} />
 
-                <p className="text-text-primary text-[14px] md:text-[15px] leading-relaxed my-5 flex-1">
+                <p className="text-text-primary text-[13px] sm:text-[14px] md:text-[15px] leading-relaxed my-3 sm:my-5 flex-1">
                   &ldquo;{t.quote}&rdquo;
                 </p>
 
