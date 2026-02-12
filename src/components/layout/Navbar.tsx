@@ -23,14 +23,20 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    if (menuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
   }, [menuOpen]);
 
   return (
     <motion.nav
-      initial={{ y: -20, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
       transition={{ duration: 0.6, ease: [0.25, 0.4, 0.25, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
@@ -38,7 +44,7 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-5 md:px-8">
         <div className="flex items-center justify-between h-[64px] sm:h-[72px]">
           {/* Logo */}
           <a href="#" className="flex items-baseline gap-px group relative">
@@ -78,7 +84,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile */}
-          <div className="flex md:hidden items-center gap-2.5">
+          <div className="flex md:hidden items-center gap-2">
             <a
               href={getGenericWhatsAppUrl()}
               target="_blank"
@@ -90,7 +96,7 @@ export default function Navbar() {
             </a>
             <button
               onClick={() => setMenuOpen(!menuOpen)}
-              className="text-text-primary p-2 relative w-10 h-10 flex items-center justify-center"
+              className="text-text-primary p-2 -mr-2 relative w-10 h-10 flex items-center justify-center"
               aria-label="Toggle menu"
             >
               <span className={`block w-5 h-px bg-current transition-all duration-300 absolute ${menuOpen ? 'rotate-45' : '-translate-y-1.5'}`} />
