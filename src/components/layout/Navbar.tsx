@@ -109,7 +109,7 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden fixed inset-0 top-[72px] bg-background/98 backdrop-blur-2xl"
+            className="md:hidden fixed inset-0 top-[64px] sm:top-[72px] bg-background/98 backdrop-blur-2xl"
           >
             <div className="flex flex-col items-center justify-center gap-10 h-full -mt-20">
               {navLinks.map((link, i) => (

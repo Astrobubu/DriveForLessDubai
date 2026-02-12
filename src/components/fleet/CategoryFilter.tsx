@@ -11,7 +11,7 @@ interface Props {
 
 export default function CategoryFilter({ categories, active, onFilterChange }: Props) {
   return (
-    <div className="flex justify-center mb-10 md:mb-14 -mx-5 px-5 sm:mx-0 sm:px-0">
+    <div className="flex justify-center mb-10 md:mb-14 overflow-hidden">
       <div className="inline-flex gap-1 sm:gap-1.5 p-1 rounded-xl bg-surface border border-border overflow-x-auto max-w-full scrollbar-hide">
         {categories.map((cat) => (
           <button
